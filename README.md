@@ -10,7 +10,7 @@ Service teams often collect information in calls, spreadsheets and notes. Incons
 
 ## Try it
 
-Clone or download this repository and open `index.html` in a modern browser. No dependencies, API keys, account or server are required.
+**[Launch the live demo](https://aiseventhecreator.github.io/concierge-one-demo/)** or clone or download this repository and open `index.html` in a modern browser. No dependencies, API keys, account or server are required.
 
 1. Pick one of three fictional jobs (studio, apartment, small office).
 2. Change crew, hours, miles, boxes or stair flights and calculate a draft.
@@ -39,7 +39,7 @@ flowchart LR
 
 ## Evidence
 
-Run `node --test tests/engine.test.cjs` using a current Node.js version. The 14 tests passed in the development workspace, including a deterministic 256-case arithmetic check, boundary rejection, export gating, revision invalidation and snapshot isolation. The UI is a separate layer; engine tests alone are not end-to-end browser certification.
+Run `node --test tests/engine.test.cjs` using a current Node.js version. The 14 tests passed in the development workspace, including a deterministic 256-case arithmetic check, boundary rejection, export gating, revision invalidation and snapshot isolation. A live Chrome session verified the default estimate ($613.80), explicit review, approval, edit invalidation, recalculation ($861.30 after increasing crew to three), switching to the office scenario and a successful JSON download event. The downloaded contents were not independently inspected. This is not full cross-browser or mobile certification.
 
 ## Safety, transparency, and status
 
